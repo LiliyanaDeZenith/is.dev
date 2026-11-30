@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "username-github-lo",
+    "email": "email-lo@gmail.com"
+  },
+  "records": {
+    "CNAME": "username-lo.github.io"
+  }
+}
